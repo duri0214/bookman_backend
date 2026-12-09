@@ -12,6 +12,7 @@
 ## Rules
 
 - `.codex/rules/` 配下の各 Markdown は参照スタブであり、実体は `../portfolio/.codex/rules/` にある。
+- テストと目検の分担は、共有元 `../portfolio/.codex/skills/review/SKILL.md` の自動テスト優先方針に従う。機械的に判定できる確認は自動化し、目検は自動化できず人の判断が重要な項目に限る。
 - 着手前に `../portfolio/.codex/rules/` のうち、作業内容に関係するルールを確認する。
 - Python・Django・テストに関係する変更では、対応する rule を読んでから作業する。
 - `main` へ直接コミットせず、Issue に対応するトピックブランチで作業する。
